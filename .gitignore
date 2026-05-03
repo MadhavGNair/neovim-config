@@ -1,0 +1,8 @@
+# lazy.nvim plugin cache (downloaded at runtime)
+/lazy/
+
+# Claude Code settings
+.claude/
+
+# macOS
+.DS_Store
